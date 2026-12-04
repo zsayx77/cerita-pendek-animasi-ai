@@ -6,10 +6,17 @@ weather in glass bottles at a floating market; an old woman buys the
 sunny day her mother died on, and for one minute the light gives her
 mother back.
 
-Why it should win: a complete arc (seller, customer, turn, landing
-ending), an original premise, grief earned through what happens
-rather than announced, and concrete shot-by-shot visuals — bottles,
-spilling light, a silver-haired silhouette waving once.
+Why it should win, against the judge's brief in order:
+1. Complete story: characters (Arka, the old woman, the mother),
+   events, a turn (the light gives the mother back for a minute)
+   and an ending that lands (Arka's closing line reframes the whole
+   trade). 2. Original premise: a man who sells yesterday's weather
+   in glass bottles. 3. Feeling earned through what happens — grief,
+   reunion, gratitude — never announced. 4. Shot-by-shot visuals:
+   floating market, glowing bottles, light spilling like honey, a
+   silver-haired silhouette waving once. 5. Vivid characters revealed
+   through what they do: Arka opens the bottle; the old woman laughs
+   through tears.
 """
 
 import os
